@@ -1,6 +1,6 @@
 # hello-pr-practice
 
-A tiny practice project for openning your first pull request.
+A tiny practice project for opening your first pull request.
 
 ## Usage
 
